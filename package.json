@@ -23,7 +23,7 @@
         "i18next-browser-languagedetector": "^8.2.0",
         "i18next-http-backend": "^3.0.2",
         "react": "^18.2.0",
-        "react-dom": "^18.2.0",
+        "react-dom": "^19.2.4",
         "react-i18next": "^16.5.4"
     },
     "devDependencies": {
@@ -32,7 +32,7 @@
         "@testing-library/react": "^16.3.1",
         "@testing-library/user-event": "^14.6.1",
         "@types/react": "^18.2.37",
-        "@types/react-dom": "^18.2.15",
+        "@types/react-dom": "^19.2.3",
         "@vitejs/plugin-react": "^4.2.0",
         "eslint": "^9.39.2",
         "eslint-config-prettier": "^10.1.8",
